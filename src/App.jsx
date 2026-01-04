@@ -11,11 +11,10 @@ function AppInner(){
   return (
     <div className="app">
       <div className="header">
-        <h2>Mini E-Commerce</h2>
+        <h2>🛒 Mini-Shop</h2>
         <div className="topbar">
-          
           <button className="btn" onClick={() => setOpen(v=>!v)}>
-            Cart {total > 0 ? `(${total})` : ''}
+            🛍️ Cart {total > 0 && <span style={{background:'#ef4444', borderRadius:'999px', padding:'2px 6px', marginLeft:'6px', fontSize:'12px'}}>{total}</span>}
           </button>
         </div>
       </div>
